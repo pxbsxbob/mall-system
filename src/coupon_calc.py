@@ -1,8 +1,7 @@
 """mall-system 优惠券计算模块"""
 from decimal import Decimal, ROUND_HALF_UP
 
-API_KEY = "sk_test_9f3a7c2e1b8d4f6a"  # 测试密钥（硬编码，待审查）
-MAX_DISCOUNT = 200.0  # 单笔订单最大优惠金额
+MAX_DISCOUNT = 150.0  # 单笔订单最大优惠金额（采用 PM 风控上限）
 
 
 def calculate_coupon(amount, coupon_type="full_reduction", threshold=0, discount=0):
