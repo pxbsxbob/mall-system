@@ -1,5 +1,6 @@
 """mall-system 优惠券计算模块"""
-from decimal import Decimal, ROUND_HALF_UP
+import os
+from decimal import Decimal
 
 MAX_DISCOUNT = 150.0  # 单笔订单最大优惠金额（采用 PM 风控上限）
 
